@@ -1,0 +1,103 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+transition:0.5s;
+background:linear-gradient(135deg,#4facfe,#00f2fe);
+}
+
+.container{
+width:100%;
+max-width:500px;
+background:rgba(255,255,255,0.2);
+backdrop-filter:blur(15px);
+padding:30px;
+border-radius:20px;
+text-align:center;
+color:white;
+box-shadow:0 8px 25px rgba(0,0,0,0.2);
+}
+
+.welcome-section{
+margin-bottom:25px;
+}
+
+.welcome-section h1{
+margin-bottom:10px;
+}
+
+.search-box{
+display:flex;
+gap:10px;
+margin-bottom:20px;
+}
+
+.search-box input{
+flex:1;
+padding:12px;
+border:none;
+border-radius:10px;
+outline:none;
+}
+
+.search-box button{
+padding:12px 20px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+background:white;
+font-weight:bold;
+}
+
+.search-box button:hover{
+transform:scale(1.05);
+}
+
+.loading{
+display:none;
+margin-bottom:20px;
+font-size:18px;
+}
+
+.weather-card{
+display:none;
+padding:20px;
+border-radius:15px;
+background:rgba(255,255,255,0.15);
+}
+
+.weather-icon{
+font-size:60px;
+margin-bottom:10px;
+}
+
+.weather-card p{
+margin:10px 0;
+font-size:18px;
+}
+
+.error{
+font-size:18px;
+font-weight:bold;
+}
+
+@media(max-width:600px){
+
+.search-box{
+flex-direction:column;
+}
+
+.search-box button{
+width:100%;
+}
+
+}
